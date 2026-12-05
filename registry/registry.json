@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "rna-aiuti-stato",
   "source_repo": "dataciviclab/rna-aiuti-stato",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-12-05",
   "gcs": {
     "clean": "year"
   },
@@ -212,7 +212,7 @@
         "rna_aiuti_stato__mart_aiuti_limiti"
       ],
       "last_run": {
-        "at": "2026-11-25T12:34:03.027984+00:00",
+        "at": "2026-12-05T15:11:28.704632+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -233,7 +233,7 @@
         "end": 2027
       },
       "partitions": {
-        "2027": 21156
+        "2027": 21199
       },
       "columns": [
         {
@@ -345,7 +345,7 @@
         "rna_misure__mart_top_misure"
       ],
       "last_run": {
-        "at": "2026-11-25T12:34:17.929050+00:00",
+        "at": "2026-12-05T15:11:47.459291+00:00",
         "year": 2027,
         "status": "SUCCESS"
       }
