@@ -33,11 +33,11 @@ Con questi dati puoi scoprire:
 
 ## Tre modi per accedere ai dati
 
-### 1. Via MCP (toolkit) — nessuna installazione
+### 1. Via MCP del Lab (`dataciviclab`) — nessuna installazione
 
 I dataset sono pubblicati in formato standard (clean + mart parquet) e
-interrogabili con gli strumenti del toolkit del Lab: `toolkit_find`,
-`toolkit_dataset_overview`, `toolkit_layer`, `toolkit_registry_show`.
+interrogabili con il server MCP `dataciviclab` ([dcl-mcp](https://github.com/dataciviclab/dcl-mcp)):
+`find`, `explore`, `gcs_query` (tabella `_data`; `layer="mart"` per i mart).
 
 ### 2. Via DuckDB diretto
 
