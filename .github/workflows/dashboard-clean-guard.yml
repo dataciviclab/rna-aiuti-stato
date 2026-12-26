@@ -1,0 +1,16 @@
+name: Dashboard CLEAN guard
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  clean-guard:
+    # Solo nell'organizzazione: nei fork personali l'allowlist (repo dataciviclab/*) non corrisponde.
+    if: github.repository_owner == 'dataciviclab'
+    uses: dataciviclab/.github/.github/workflows/dashboard-clean-guard-reusable.yml@main
