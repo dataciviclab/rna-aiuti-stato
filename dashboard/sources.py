@@ -19,6 +19,11 @@ from lab_connectors.duckdb.queries import (
 from lab_connectors.duckdb.queries import (
     query_clean as _query_clean,
 )
+from lab_connectors.formatters import (  # noqa: F401  # re-export per pagine
+    fmt_eur,
+    fmt_num,
+    fmt_pct,
+)
 from lab_connectors.registry import load_registry
 
 # ── Costanti dominio ────────────────────────────────────────────────────────
