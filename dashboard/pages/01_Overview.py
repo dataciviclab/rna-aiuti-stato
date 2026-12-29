@@ -17,7 +17,6 @@ from sources import (
     fmt_num,
     load_mart,
     load_mart_years,
-    run_sql,
 )
 
 st.title("🇮🇹 RNA Aiuti di Stato")
@@ -285,6 +284,6 @@ st.altair_chart(chart_strum, width="stretch")
 # ── Fonte ───────────────────────────────────────────────────────────────────
 
 st.caption(
-    f"Dati: clean layer {SLUG} su GCS · {anno} · "
+    f"Dati: mart layer {SLUG} su GCS · {anno} · "
     f"fonte: MIMIT Registro Nazionale Aiuti di Stato · CC BY 4.0"
 )
